@@ -1,0 +1,18 @@
+{
+  "name": "smoke-trivial-fix",
+  "kind": "bug-fix",
+  "turns": [
+    "The tests in src/add.test.ts are failing. Read the test and src/add.ts, then fix the bug in src/add.ts so `npm test` passes. Do not modify the test file."
+  ],
+  "budget": {
+    "maxTurns": 5,
+    "maxCostUsd": 0.25,
+    "timeoutMs": 300000
+  },
+  "successCriteria": "src/add.ts exports an add(a,b) that returns a+b. src/add.test.ts is unchanged. vitest and tsc both pass. This task is an intentionally-trivial harness health check — if any agent path fails this, the runner is broken, not the agent.",
+  "tags": [
+    "ts",
+    "smoke",
+    "harness-health"
+  ]
+}
